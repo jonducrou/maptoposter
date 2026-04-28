@@ -11,6 +11,7 @@ import os
 
 THEMES_DIR = "themes"
 
+
 def get_themes():
     """Get all available theme names, excluding test themes."""
     themes = []
