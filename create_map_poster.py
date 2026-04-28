@@ -464,7 +464,7 @@ def fetch_admin_boundaries(point, dist, admin_levels):
                 filtered = boundaries[mask]
                 if not filtered.empty:
                     all_boundaries.append(filtered)
-        except Exception as e:
+        except Exception:
             # Silently continue if a particular level fails
             pass
 
